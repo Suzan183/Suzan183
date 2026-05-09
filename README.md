@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Suzan Mustafa 👋
 
-<!--
-**Suzan183/Suzan183** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer based in Trondheim, Norway.
 
-Here are some ideas to get you started:
+## Tech Stack
+- React / React Native
+- FastAPI
+- Java / Python / C# / PHP
+- JavaScript / TypeScript
+- SQL
+  
+## Currently
+- Studying Information Processing at NTNU
+- Building full-stack and mobile applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Mobile Application Project
+- Wiki Project
+
+## Contact
+LinkedIn: https://www.linkedin.com/in/suzan-mustafa-a3959669/
